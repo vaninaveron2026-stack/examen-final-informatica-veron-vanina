@@ -1,6 +1,7 @@
 # Presentación en Gamma
 
 - **Enlace público de Gamma:**
+ [[enlace gamma](https://gamma.app/docs/Informe-de-Evaluacion-de-Riesgos-y-Medidas-de-Prevencion-en-Lodge-l6glsajtq17vqed)]
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (módulo, nombre, tecnicatura)
